@@ -2,7 +2,7 @@
 
 **让任何人都能在 Windows 上零门槛运行企业级本地 AI 助手**
 
-🌐 官网：[https://openclaw.ikidi.top/](https://openclaw.ikidi.top/)
+🌐 官网：[https://xiake.yun](https://xiake.yun)
 
 ---
 
@@ -219,8 +219,8 @@ API Key 存储在本机用户目录下的配置文件中，不会上传到任何
 
 ## 九、关于
 
-虾壳云由**山东科狄技术服务有限公司**开发维护，基于 [OpenClaw](https://github.com/openclaw/openclaw) 开源框架打包制作。
+虾壳云基于 [OpenClaw](https://github.com/openclaw/openclaw) 开源框架打包制作。
 
-- 🌐 官网：[https://openclaw.ikidi.top/](https://openclaw.ikidi.top/)
+- 🌐 官网：[https://xiake.yun](https://xiake.yun)
 
 如遇问题或需要帮助，欢迎通过官方渠道联系**专属客服**。
