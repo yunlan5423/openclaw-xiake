@@ -171,7 +171,7 @@ OpenClaw Skills 让 AI 助手具备执行真实操作的能力，而不仅仅是
 
 **第一步：免费下载并安装**
 
-前往 [https://xiake.yun](https://xiake.yun) **免费下载** `.exe` 安装包，双击运行，按向导完成安装。
+前往 [https://xiake.yun](https://gitee.com/link?target=https%3A%2F%2Fxiake.yun) **免费下载** `.zip` 安装包，解压后双击运行Openclaw Windows一键启动.exe，按向导完成安装启动。
 
 **第二步：启动并部署**
 
